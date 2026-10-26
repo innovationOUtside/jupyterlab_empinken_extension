@@ -37,6 +37,10 @@ Associated tools: in [`tm351_nb_utils`](https://github.com/innovationOUtside/nb_
 ## Requirements
 
 - JupyterLab >= 4.0.0
+- Python >= 3.10
+
+The cell background colors automatically use darker shades when JupyterLab's
+dark theme is active.
 
 ## Initial set-up
 
@@ -96,7 +100,7 @@ The `jlpm` command is JupyterLab's pinned version of
 # Install package in development mode
 pip install -e "."
 # Link your development version of the extension with JupyterLab
-jupyter labextension develop . --overwrite
+jupyter-builder develop --overwrite .
 # Rebuild extension Typescript source after making changes
 
 ```
@@ -124,7 +128,7 @@ jupyter lab build --minimize=False
 pip uninstall jupyterlab_empinken_extension
 ```
 
-In development mode, you will also need to remove the symlink created by `jupyter labextension develop`
+In development mode, you will also need to remove the symlink created by `jupyter-builder develop`
 command. To find its location, you can run `jupyter labextension list` to figure out where the `labextensions`
 folder is located. Then you can remove the symlink named `jupyterlab_empinken_extension` within that folder.
 
