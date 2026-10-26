@@ -12,10 +12,10 @@
 }
 
 body[data-jp-theme-light='false'] {
-  --iou-activity-bg-color: #24445a;
-  --iou-solution-bg-color: #25472e;
-  --iou-learner-bg-color: #514823;
-  --iou-tutor-bg-color: #512f3b;
+  --iou-activity-bg-color: #5187ac;
+  --iou-solution-bg-color: #63ba7a;
+  --iou-learner-bg-color: #e6d48a;
+  --iou-tutor-bg-color: #e56f7b;
 }
 
 /*
