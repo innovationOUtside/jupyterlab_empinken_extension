@@ -43,13 +43,18 @@ const plugin: JupyterFrontEndPlugin<void> = {
           );
 
           // Handle the background colours
-          // The document object is always available.
-          const root = document.documentElement;
+          // Set the variables on body so they override the theme fallbacks in base.css.
+          const root = document.body;
           const updateSettings = (): void => {
             console.log('jupyterlab_empinken_extension settings updated');
             update_empinken_settings(loaded_settings, root);
           };
           updateSettings();
+          // Switch between the light and dark colour settings when the theme changes.
+          new MutationObserver(updateSettings).observe(root, {
+            attributes: true,
+            attributeFilter: ['data-jp-theme-light']
+          });
           // Update settings if the settings are changed
           // In the case of empinken, the following will happen
           // immediately the settings are saved (click in the settings canvas to trigger the update):

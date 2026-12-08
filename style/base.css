@@ -11,11 +11,12 @@
   --iou-tutor-bg-color: lightpink;
 }
 
+/* Fallbacks if settings are unavailable; the extension overrides these from user settings. */
 body[data-jp-theme-light='false'] {
-  --iou-activity-bg-color: #5187ac;
-  --iou-solution-bg-color: #63ba7a;
-  --iou-learner-bg-color: #e6d48a;
-  --iou-tutor-bg-color: #e56f7b;
+  --iou-activity-bg-color: #284b63;
+  --iou-solution-bg-color: #285c38;
+  --iou-learner-bg-color: #605322;
+  --iou-tutor-bg-color: #713640;
 }
 
 /*
