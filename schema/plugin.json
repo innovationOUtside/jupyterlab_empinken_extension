@@ -82,6 +82,30 @@
       "description": "The base color for the tutor cell background",
       "default": "lightpink"
     },
+    "activity_dark_color": {
+      "type": "string",
+      "title": "Activity color (dark theme)",
+      "description": "The color for the activity cell background when a dark theme is active",
+      "default": "#284b63"
+    },
+    "solution_dark_color": {
+      "type": "string",
+      "title": "Solution color (dark theme)",
+      "description": "The color for the solution cell background when a dark theme is active",
+      "default": "#285c38"
+    },
+    "learner_dark_color": {
+      "type": "string",
+      "title": "Learner color (dark theme)",
+      "description": "The color for the learner cell background when a dark theme is active",
+      "default": "#605322"
+    },
+    "tutor_dark_color": {
+      "type": "string",
+      "title": "Tutor color (dark theme)",
+      "description": "The color for the tutor cell background when a dark theme is active",
+      "default": "#713640"
+    },
     "activity_tag": {
       "type": "string",
       "title": "Activity tag name",

@@ -40,7 +40,12 @@ Associated tools: in [`tm351_nb_utils`](https://github.com/innovationOUtside/nb_
 - Python >= 3.10
 
 The cell background colors automatically use darker shades when JupyterLab's
-dark theme is active.
+dark theme is active. The default dark-mode palette provides at least 7:1
+contrast with white text; the light-mode palette is unchanged.
+
+Light and dark colors can be customised separately in
+*Settings → Settings Editor → jupyterlab_empinken_extension* (e.g. *Activity
+color* and *Activity color (dark theme)*). Any CSS color value is accepted.
 
 ## Initial set-up
 

@@ -120,9 +120,12 @@ export function update_empinken_settings(
   // The CSS rules are defined in ../style/base.css.
   // The jupyterlab-celltagsclasses extensions creates a class of the form cell-tag-TAG
   // for a cell tag TAG. The class is removed if the TAG is removed.
+  // JupyterLab sets data-jp-theme-light on the body element for the active theme.
+  const isDark = document.body.dataset.jpThemeLight === 'false';
   for (const typ of typs) {
     // Get the background colour for an empinken type from user-settings.
-    let color = settings.get(`${typ}_color`).composite as string;
+    let color = settings.get(isDark ? `${typ}_dark_color` : `${typ}_color`)
+      .composite as string;
     // Get the background render flag for an empinken type from user-settings.
     const render = settings.get(`${typ}_render`).composite as boolean;
     // if we don't want to render the background colour, make it transparent
